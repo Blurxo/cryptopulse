@@ -1,0 +1,5 @@
+{
+  "name": "Copy of CryptoPulse",
+  "description": "A real-time cryptocurrency news aggregator powered by Gemini Search Grounding. It fetches and summarizes the latest top 5 crypto stories from the web.",
+  "requestFramePermissions": []
+}
